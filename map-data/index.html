@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shufflebee: open map data</title>
+<style>
+:root { color-scheme: light dark; --bg: #fffbf2; --card: #fff; --line: #d2c3a0; --ink: #1b1813; --soft: #6b6150; --link: #8a5a00 }
+@media (prefers-color-scheme: dark) { :root { --bg: #17140f; --card: #211d16; --line: #5c513e; --ink: #f5eedd; --soft: #b9ad93; --link: #ffd873 } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, "Segoe UI", Roboto, sans-serif }
+main { max-width: 620px; margin: 0 auto; padding: 40px 20px 60px }
+header { text-align: center }
+h1 { font-size: 34px; line-height: 1.2; margin: 10px 0 4px }
+header p { margin: 0; color: var(--soft) }
+section { background: var(--card); border: 1.5px solid var(--line); border-radius: 28px; padding: 10px 26px 18px; margin-top: 26px }
+h2 { font-size: 23px; margin: 14px 0 6px }
+h3 { font-size: 17px; margin: 20px 0 2px }
+p { margin: 4px 0 10px; overflow-wrap: anywhere }
+a { color: var(--link) }
+.date { color: var(--soft) }
+</style>
+</head>
+<body>
+<main>
+<header><h1>Open map data</h1><p><a href="../index.html">Shufflebee</a></p></header>
+<section>
+<p>The map in Shufflebee contains information from OpenStreetMap. These files are the adapted data as the game uses it, offered under the same license.</p>
+<p>© OpenStreetMap contributors. Available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. More: <a href="https://www.openstreetmap.org/copyright">www.openstreetmap.org/copyright</a></p>
+<h3><a href="rivers.geojson" download>rivers.geojson</a></h3><p>Rivers, simplified, joined into connected lines and given a width. GeoJSON, longitude and latitude (WGS 84).</p><h3><a href="lakes.geojson" download>lakes.geojson</a></h3><p>Lakes drawn as outlines (the western prairies and mountains). GeoJSON, WGS 84.</p><h3><a href="roads.geojson" download>roads.geojson</a></h3><p>Roads, simplified. Many come from public domain sources: U.S. Census TIGER/Line and Natural Earth. GeoJSON, WGS 84.</p><h3><a href="water.tif" download>water.tif</a></h3><p>Lakes and coasts as cells of 1/250 degree. 1 is water; 0 is land, or open sea far from any shore. GeoTIFF, EPSG:4326.</p>
+<h3>What was changed</h3><p>Only Canada, the United States and Mexico were kept; small waters were left out; lines were simplified and joined; coasts and lakes were turned into cells.</p>
+<h3>Sources</h3><p>OpenStreetMap extracts by Geofabrik (<a href="https://download.geofabrik.de">download.geofabrik.de</a>), and geo-maps 0.6.0 by Simone Primarosa for the coasts and lakes of the far north (<a href="https://github.com/simonepri/geo-maps">github.com/simonepri/geo-maps</a>).</p>
+<p>Nothing else in the game is covered by this license.</p>
+</section>
+</main>
+</body>
+</html>
